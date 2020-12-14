@@ -13,7 +13,7 @@ Ejecutando un script de VRT sobre las pantallas de la app, logramos encontrar un
 
 Dado que los apks dejaron de funcionar en el tab statistics, el resto de las imágenes saldrán con error. Esto ocurrió en los mutantes 1,2,3 y 4.
 
-## Código de ejecución
+## Código de ejecución
 
 Para ejecutar las pruebas VRT, utilizamos adb para la automatización de las acciones. Para esto, definimos diferentes tipos de gestos (o comandos) y creamos una lista organizada de los pasos a seguir.
 ```javascript
