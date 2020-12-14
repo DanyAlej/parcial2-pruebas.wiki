@@ -11,4 +11,4 @@ Ejecutando un script de VRT sobre las pantallas de la app, logramos encontrar un
 | ![Original history](https://github.com/DanyAlej/parcial2-pruebas/blob/main/images/original/history_screen_1.png)  | ![Mutante history](https://github.com/DanyAlej/parcial2-pruebas/blob/main/images/mutant/history_screen_1.png)  |  ![VRT history](https://github.com/DanyAlej/parcial2-pruebas/blob/main/images/vrt/history_screen_1.png) |
 | ![Original statistics](https://github.com/DanyAlej/parcial2-pruebas/blob/main/images/original/statistics_screen.png) |![Mutant statistics](https://github.com/DanyAlej/parcial2-pruebas/blob/main/images/mutant/statistics_screen.png)  |![VRT statistics](https://github.com/DanyAlej/parcial2-pruebas/blob/main/images/vrt/statistics_screen.png)  |
 
-Dado que los apks dejaron de funcionar en el tab statistics, el resto de las imágenes saldrán con error.
+Dado que los apks dejaron de funcionar en el tab statistics, el resto de las imágenes saldrán con error. Esto ocurrió en los mutantes 1,2,3 y 4.
