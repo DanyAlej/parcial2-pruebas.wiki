@@ -192,6 +192,7 @@ compareImages(
         })
 ```
 
+***
 Otra forma de realizar VRT sobre los mutantes fue usando el siguiente script cada vez que se instalaba un nuevo mutante. Este Script se ejecutaba usando la herramienta construida en el curso, que a su vez realizaba la comparación con las imágenes base:
 ```
 @echo off
